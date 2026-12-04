@@ -10,7 +10,7 @@ A comprehensive relational database designed and implemented from scratch using 
 
 ## Database Schema (ERD)
 
-![Database Diagram](diagrams/DatabaseDiagram.png)
+![Database Diagram]("C:\Users\ALALMIA\Downloads\Hotel Management System.jpg")
 
 ---
 
