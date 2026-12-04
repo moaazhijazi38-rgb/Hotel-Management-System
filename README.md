@@ -44,35 +44,33 @@ Hotel-Management-System-SQL/
 │   └── DatabaseDiagram.png  # SSMS Database Diagram showcasing all 19 tables and keys
 └── README.md                # Project documentation
 
-Analytical Reports (03_Reports.sql)
-The reporting script includes 8 practical T-SQL queries utilizing INNER JOIN, LEFT JOIN, GROUP BY, HAVING, ISNULL, aggregate functions, and subqueries:
+---
 
-Available Rooms Report: Lists all currently available rooms with their type, capacity, and nightly rate ordered from lowest to highest price.
+## Analytical Reports (`03_Reports.sql`)
 
-Comprehensive Bookings Overview: Displays all bookings alongside guest, room, status, assigned employee (or online booking label), and applied promo code.
+The reporting script includes 8 practical T-SQL queries utilizing `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, `HAVING`, `ISNULL`, aggregate functions, and subqueries:
 
-Additional Services Revenue Report: Calculates total quantity sold and total revenue per service, including services with zero demand.
+1. **Available Rooms Report:** Lists all currently available rooms with their type, capacity, and nightly rate ordered from lowest to highest price.
+2. **Comprehensive Bookings Overview:** Displays all bookings alongside guest, room, status, assigned employee (or online booking label), and applied promo code.
+3. **Additional Services Revenue Report:** Calculates total quantity sold and total revenue per service, including services with zero demand.
+4. **Outstanding Financial Balances:** Identifies checked-out bookings with unpaid remaining balances by comparing final invoices against total payments.
+5. **Repeat Guests Analysis:** Finds returning guests with more than one booking and ranks them by total booked nights.
+6. **Above-Average Salaries (Subquery):** Retrieves active employees earning more than the average salary of all active staff.
+7. **Technicians Performance & Maintenance Costs:** Summarizes total assigned requests and maintenance costs per technician, including unassigned or inactive staff.
+8. **Pending Management Reviews:** Lists guest reviews awaiting a management response, prioritized from lowest to highest rating.
 
-Outstanding Financial Balances: Identifies checked-out bookings with unpaid remaining balances by comparing final invoices against total payments.
+---
 
-Repeat Guests Analysis: Finds returning guests with more than one booking and ranks them by total booked nights.
+## How to Run
 
-Above-Average Salaries (Subquery): Retrieves active employees earning more than the average salary of all active staff.
+1. Open **SQL Server Management Studio (SSMS)** and connect to your SQL Server instance.
+2. Execute `01_Schema.sql` to create the `HotelManagementSystem` database and all 19 tables.
+3. Execute `02_SeedData.sql` to populate the tables with sample operational data.
+4. Execute `03_Reports.sql` to run the analytical queries and inspect the results.
 
-Technicians Performance & Maintenance Costs: Summarizes total assigned requests and maintenance costs per technician, including unassigned or inactive staff.
+---
 
-Pending Management Reviews: Lists guest reviews awaiting a management response, prioritized from lowest to highest rating.
+## Author
 
-How to Run
-Open SQL Server Management Studio (SSMS) and connect to your SQL Server instance.
-
-Execute 01_Schema.sql to create the HotelManagementSystem database and all 19 tables.
-
-Execute 02_SeedData.sql to populate the tables with sample operational data.
-
-Execute 03_Reports.sql to run the analytical queries and inspect the results.
-
-Author
-Moaaz Hijazi
-
-GitHub: @moaazhijazi38-rgb
+**Moaaz Hijazi**  
+GitHub: [@moaazhijazi38-rgb](https://github.com/moaazhijazi38-rgb)
