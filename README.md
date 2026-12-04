@@ -35,7 +35,7 @@ A comprehensive relational database designed and implemented from scratch using 
 
 ## Project Structure
 
-```text
+
 Hotel-Management-System-SQL/
 ├── 01_Schema.sql            # DDL script creating the database, 19 tables, relationships & constraints
 ├── 02_SeedData.sql          # Realistic multi-level test dataset covering edge cases (NULLs, balances, zero-demand items)
@@ -43,3 +43,36 @@ Hotel-Management-System-SQL/
 ├── diagrams/
 │   └── DatabaseDiagram.png  # SSMS Database Diagram showcasing all 19 tables and keys
 └── README.md                # Project documentation
+
+Analytical Reports (03_Reports.sql)
+The reporting script includes 8 practical T-SQL queries utilizing INNER JOIN, LEFT JOIN, GROUP BY, HAVING, ISNULL, aggregate functions, and subqueries:
+
+Available Rooms Report: Lists all currently available rooms with their type, capacity, and nightly rate ordered from lowest to highest price.
+
+Comprehensive Bookings Overview: Displays all bookings alongside guest, room, status, assigned employee (or online booking label), and applied promo code.
+
+Additional Services Revenue Report: Calculates total quantity sold and total revenue per service, including services with zero demand.
+
+Outstanding Financial Balances: Identifies checked-out bookings with unpaid remaining balances by comparing final invoices against total payments.
+
+Repeat Guests Analysis: Finds returning guests with more than one booking and ranks them by total booked nights.
+
+Above-Average Salaries (Subquery): Retrieves active employees earning more than the average salary of all active staff.
+
+Technicians Performance & Maintenance Costs: Summarizes total assigned requests and maintenance costs per technician, including unassigned or inactive staff.
+
+Pending Management Reviews: Lists guest reviews awaiting a management response, prioritized from lowest to highest rating.
+
+How to Run
+Open SQL Server Management Studio (SSMS) and connect to your SQL Server instance.
+
+Execute 01_Schema.sql to create the HotelManagementSystem database and all 19 tables.
+
+Execute 02_SeedData.sql to populate the tables with sample operational data.
+
+Execute 03_Reports.sql to run the analytical queries and inspect the results.
+
+Author
+Moaaz Hijazi
+
+GitHub: @moaazhijazi38-rgb
