@@ -8,13 +8,6 @@ A comprehensive relational database designed and implemented from scratch using 
 
 ---
 
-## Database Schema (ERD)
-
-![Database Diagram](<img width="2052" height="1152" alt="Hotel Management System" src="https://github.com/user-attachments/assets/c42e7a8b-34f7-47aa-9757-ced7b3c68f8e" />
-)
-
----
-
 ## Key Design Highlights
 
 * **3NF Normalization (19 Tables):** Separated lookup entities (`RoomStatus`, `RoomType`, `BookingStatus`, `DiscountType`, `MaintenanceStatus`, `Priorities`) from transactional tables to eliminate redundancy and maintain consistency.
